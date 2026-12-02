@@ -6,7 +6,7 @@
 
 הורידו את [תיקיית התרגול כקובץ ZIP](https://github.com/eladshilo112/type-foundry/releases/download/v1.0.0/registration-example.zip), חלצו אותה ולחצו פעמיים על `index.html`. ייפתח בדפדפן דף הרשמה לתרגול. אפשר להקליד שם בדוי. הדוגמה פועלת על המחשב שלכם.
 
-לקריאה נוספת, [מדריך ל־12 מאגרי עיצוב](REPOSITORIES.he.md) ו[קובצי התרגיל](example/site/).
+להמשך לפי סדר, פתחו את [חמשת התרגילים לבניית אתר ראשון בעברית](COURSE.he.md). לצדם תמצאו [מדריך ל־12 מאגרי עיצוב](REPOSITORIES.he.md) ואת [קובצי התרגיל](example/site/).
 
 ## הורדה והפעלה
 
