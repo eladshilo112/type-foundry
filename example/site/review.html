@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>סדנת בניית אתרים | הדגמה מקומית</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eeeae0;color:#132e34;font:18px/1.52 Arial,sans-serif}main{max-width:1080px;margin:auto;padding:46px 48px}header{font:bold 16px/1.4 Arial,sans-serif;display:flex;align-items:center;justify-content:space-between;padding-block-end:18px;border-block-end:1px solid #758780}header small{font-weight:400}.layout{display:grid;grid-template-columns:1.12fr 1fr;gap:clamp(32px,7vw,98px);align-items:start;margin-block-start:56px}h1{font-size:clamp(44px,5vw,76px);line-height:1.02;margin:12px 0 24px;letter-spacing:0}h2{font-size:25px;line-height:1.25;margin:0 0 20px}p{margin:0 0 16px}.agenda{margin:0 0 25px;font-size:17px;max-width:32ch}.kicker{font-weight:bold;color:#166359;font-size:15px}.details{display:flex;gap:30px;border-block-start:1px solid #94a49d;padding-top:16px;margin-top:20px}.details dt{font-size:14px;color:#465b57}.details dd{margin:0;font-size:24px;font-weight:bold}.card{background:#fffdf8;padding:30px;border:1px solid #bdc6ba;border-radius:8px}label{display:block;font-weight:600}input,button{display:block;width:100%;font:inherit;border-radius:5px}input{margin:4px 0 13px;padding:9px 12px;border:1px solid #748782;background:white;color:#132e34;text-align:start}button{background:#0b534a;color:white;font-weight:700;padding:12px 10px;border:0;cursor:pointer}#success{color:#0b534a;font-weight:bold;margin:14px 0 0}.err{color:#962b1b;margin:-7px 0 12px;font-size:16px}#success:empty{display:none}@media(max-width:700px){main{padding:20px}.layout{grid-template-columns:1fr;margin-top:23px;gap:20px}.card{padding:20px}h1{margin:7px 0 13px;font-size:42px}.agenda{margin:0}.details{padding-top:9px;margin:13px 0 0}.details dd{font-size:20px}h2{margin-bottom:13px}}
+</style>
+</head>
+<body><main><header><b dir="ltr">AINATION</b><small>דף הדגמה</small></header><div class="layout"><section>
+<div class="kicker">סדנה מעשית בעברית</div><h1>בונים אתר<br>עם בינה מלאכותית</h1>
+<p class="agenda">מרעיון למסך הרשמה שעובד גם בטלפון. מתרגלים יחד כתיבה, עיצוב ובדיקה.</p>
+<dl class="details"><div><dt>משך הסדנה</dt><dd>שעה וחצי</dd></div><div><dt>מחיר לדוגמה</dt><dd><bdi id="price" dir="ltr"><span id="digits">120</span>&nbsp;<span id="shekel">₪</span></bdi></dd></div></dl>
+</section><form class="card" id="signup"><h2>הרשמה לסדנה</h2>
+<label for="name">שם מלא</label><input autocomplete="name" id="name" name="name" required>
+<label for="email">דואר אלקטרוני</label><input id="email" name="email" type="email" dir="ltr" autocomplete="email" required>
+<button id="submit">הרשמה לסדנה</button><p id="success" role="status"></p>
+</form></div></main><script>
+document.getElementById('signup').addEventListener('submit',event=>{
+ event.preventDefault();
+ document.getElementById('success').textContent='ההרשמה לדוגמה הושלמה.';
+});
+</script><script>
+const form=document.querySelector('#signup');
+form.addEventListener('invalid',event=>{
+ const input=event.target;
+ event.preventDefault();
+ if (form.querySelector(':invalid') !== input) return;
+ let note=document.getElementById(input.id+'-error');
+ if (!note){
+   note=document.createElement('p');note.id=input.id+'-error';note.className='err';note.setAttribute('role','alert');input.after(note);
+ }
+ note.textContent=input.id==='name'?'כתבו את השם שתרצו שיופיע בהרשמה.':input.validity.valueMissing?'כתבו כתובת דואר אלקטרוני.':'השלימו את הכתובת, למשל demo@example.org.';
+ input.setAttribute('aria-invalid','true');input.setAttribute('aria-describedby',note.id);
+ input.focus();
+},true);
+form.addEventListener('input',event=>{
+ const input=event.target;
+ if(input.validity.valid){
+  document.getElementById(input.id+'-error')?.remove();input.removeAttribute('aria-invalid');input.removeAttribute('aria-describedby');
+ }
+});
+</script></body></html>
