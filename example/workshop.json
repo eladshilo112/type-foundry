@@ -1,0 +1,40 @@
+{
+  "name": "Workshop",
+  "reference": "דף הרשמה לדוגמה לסדנת בינה מלאכותית",
+  "rationale": "כותרת באות ספר וטקסט שימושי בגופן מסך. המחיר משמש לבדיקת ספרות וסימן השקל.",
+  "roles": {
+    "display": {
+      "family": "frank-ruhl-libre",
+      "weights": [
+        700
+      ]
+    },
+    "body": {
+      "family": "assistant",
+      "weights": [
+        400,
+        600
+      ]
+    },
+    "numeric": {
+      "family": "frank-ruhl-libre",
+      "weights": [
+        500
+      ],
+      "features": [
+        "tnum",
+        "lnum"
+      ]
+    },
+    "label": {
+      "family": "assistant",
+      "weights": [
+        600
+      ]
+    }
+  },
+  "sample": {
+    "project": "סדנת בינה מלאכותית",
+    "headline": "להירשם לסדנה בעברית"
+  }
+}

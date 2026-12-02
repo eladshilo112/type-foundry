@@ -1,0 +1,775 @@
+{
+ "version": "2026-11-25.5",
+ "note": "Curated catalogue. Editorial fields (class, roles, voice, best_for) are judgement. Measured facts live in font-metrics.json and come from the font files via tf.py bank-sync.",
+ "open": [
+  {
+   "id": "heebo",
+   "family": "Heebo",
+   "gf_dir": "ofl/heebo",
+   "licence": "OFL-1.1",
+   "class": "sans-grotesque",
+   "roles": [
+    "body",
+    "ui",
+    "heading",
+    "numeric",
+    "label"
+   ],
+   "voice": "נקי, ניטרלי, עכשווי. הלטינית מבוססת Roboto",
+   "best_for": "כללי; פרויקט עירוני או טכנולוגי; ברירת מחדל בטוחה ולכן גם הנפוצה ביותר",
+   "aliases": [
+    "Heebo Variable"
+   ]
+  },
+  {
+   "id": "assistant",
+   "family": "Assistant",
+   "gf_dir": "ofl/assistant",
+   "licence": "OFL-1.1",
+   "class": "sans-humanist",
+   "roles": [
+    "body",
+    "ui",
+    "label",
+    "numeric"
+   ],
+   "voice": "קל, אוורירי, ידידותי. הלטינית מבוססת Source Sans",
+   "best_for": "טקסט רץ, טבלאות מחירים, תוויות בתכניות; משפחות צעירות",
+   "aliases": [
+    "Assistant Variable"
+   ]
+  },
+  {
+   "id": "rubik",
+   "family": "Rubik",
+   "gf_dir": "ofl/rubik",
+   "licence": "OFL-1.1",
+   "class": "sans-rounded",
+   "roles": [
+    "heading",
+    "ui",
+    "body"
+   ],
+   "voice": "רך, מעוגל מעט, צעיר ונגיש",
+   "best_for": "התחדשות עירונית, קהל צעיר, מותג ידידותי; פחות מתאים ליוקרה",
+   "aliases": [
+    "Rubik Variable"
+   ]
+  },
+  {
+   "id": "noto-sans-hebrew",
+   "family": "Noto Sans Hebrew",
+   "gf_dir": "ofl/notosanshebrew",
+   "licence": "OFL-1.1",
+   "class": "sans-neutral",
+   "roles": [
+    "body",
+    "ui",
+    "label",
+    "numeric"
+   ],
+   "voice": "ניטרלי מאוד, כולל ציר רוחב לגרסאות צרות",
+   "best_for": "תוויות צפופות בתכניות, טבלאות, אותיות קטנות"
+  },
+  {
+   "id": "noto-serif-hebrew",
+   "family": "Noto Serif Hebrew",
+   "gf_dir": "ofl/notoserifhebrew",
+   "licence": "OFL-1.1",
+   "class": "serif",
+   "roles": [
+    "body",
+    "heading",
+    "display"
+   ],
+   "voice": "סריפי קריא, ספרותי, כולל ציר רוחב",
+   "best_for": "חוברת עם טקסט ארוך, סיפור מותג"
+  },
+  {
+   "id": "frank-ruhl-libre",
+   "family": "Frank Ruhl Libre",
+   "gf_dir": "ofl/frankruhllibre",
+   "licence": "OFL-1.1",
+   "class": "serif-traditional",
+   "roles": [
+    "display",
+    "heading",
+    "numeric"
+   ],
+   "voice": "קלאסי, סמכותי, מורשת; ניגודיות גבוהה",
+   "best_for": "יוקרה קלאסית, בוטיק, כותרות ומספרים גדולים",
+   "aliases": [
+    "FrankRuhlLibre",
+    "Frank Ruhl"
+   ]
+  },
+  {
+   "id": "david-libre",
+   "family": "David Libre",
+   "gf_dir": "ofl/davidlibre",
+   "licence": "OFL-1.1",
+   "class": "serif-traditional",
+   "roles": [
+    "body",
+    "heading"
+   ],
+   "voice": "רשמי, מסמכי, מוכר לכל קורא עברית",
+   "best_for": "מסמכים, מפרטים, נספחים משפטיים; לא לכותרות שיווקיות",
+   "aliases": [
+    "DavidLibre"
+   ]
+  },
+  {
+   "id": "alef",
+   "family": "Alef",
+   "gf_dir": "ofl/alef",
+   "licence": "OFL-1.1",
+   "class": "sans-humanist",
+   "roles": [
+    "body",
+    "ui"
+   ],
+   "voice": "הומניסטי פשוט, שני משקלים בלבד",
+   "best_for": "טקסט רץ פשוט; מוגבל בהיררכיה"
+  },
+  {
+   "id": "open-sans",
+   "family": "Open Sans",
+   "gf_dir": "ofl/opensans",
+   "licence": "OFL-1.1",
+   "class": "sans-humanist",
+   "roles": [
+    "body",
+    "ui",
+    "label"
+   ],
+   "voice": "הומניסטי ניטרלי, רחב ונוח לקריאה, כולל ציר רוחב",
+   "best_for": "גוף טקסט באתר, ממשקים",
+   "aliases": [
+    "Open Sans Hebrew",
+    "OpenSansHebrew",
+    "Open Sans Variable"
+   ]
+  },
+  {
+   "id": "ibm-plex-sans-hebrew",
+   "family": "IBM Plex Sans Hebrew",
+   "gf_dir": "ofl/ibmplexsanshebrew",
+   "licence": "OFL-1.1",
+   "class": "sans-technical",
+   "roles": [
+    "ui",
+    "label",
+    "numeric",
+    "body"
+   ],
+   "voice": "טכני, מדויק, הנדסי",
+   "best_for": "מפרט טכני, נתונים, תוויות; מותג טכנולוגי"
+  },
+  {
+   "id": "secular-one",
+   "family": "Secular One",
+   "gf_dir": "ofl/secularone",
+   "licence": "OFL-1.1",
+   "class": "display-sans",
+   "roles": [
+    "display"
+   ],
+   "voice": "כבד, בטוח, פוסטרי; משקל אחד",
+   "best_for": "כותרת קמפיין קצרה, שלט, מבצע"
+  },
+  {
+   "id": "suez-one",
+   "family": "Suez One",
+   "gf_dir": "ofl/suezone",
+   "licence": "OFL-1.1",
+   "class": "display-serif",
+   "roles": [
+    "display"
+   ],
+   "voice": "סריפי כבד וחם; משקל אחד",
+   "best_for": "כותרת קצרה עם אופי; שילוט"
+  },
+  {
+   "id": "varela-round",
+   "family": "Varela Round",
+   "gf_dir": "ofl/varelaround",
+   "licence": "OFL-1.1",
+   "class": "sans-rounded",
+   "roles": [
+    "ui",
+    "heading"
+   ],
+   "voice": "מעוגל, רך, ידידותי; משקל אחד",
+   "best_for": "מותג משפחתי וקליל; מוגבל כי אין משקלים"
+  },
+  {
+   "id": "karantina",
+   "family": "Karantina",
+   "gf_dir": "ofl/karantina",
+   "licence": "OFL-1.1",
+   "class": "display-condensed",
+   "roles": [
+    "display"
+   ],
+   "voice": "צר וגבוה, פוסטרי",
+   "best_for": "כותרת ענק צרה, מספר גדול, באנר"
+  },
+  {
+   "id": "fredoka",
+   "family": "Fredoka",
+   "gf_dir": "ofl/fredoka",
+   "licence": "OFL-1.1",
+   "class": "display-rounded",
+   "roles": [
+    "display",
+    "heading"
+   ],
+   "voice": "עגול, שמח, ילדותי",
+   "best_for": "קהילה, משפחות צעירות, אירוע; לא ליוקרה"
+  },
+  {
+   "id": "miriam-libre",
+   "family": "Miriam Libre",
+   "gf_dir": "ofl/miriamlibre",
+   "licence": "OFL-1.1",
+   "class": "sans-geometric",
+   "roles": [
+    "label",
+    "ui"
+   ],
+   "voice": "גיאומטרי קל, רטרו ישראלי",
+   "best_for": "תוויות, כיתוב משני"
+  },
+  {
+   "id": "bellefair",
+   "family": "Bellefair",
+   "gf_dir": "ofl/bellefair",
+   "licence": "OFL-1.1",
+   "class": "serif-display",
+   "roles": [
+    "display"
+   ],
+   "voice": "סריפי עדין ואלגנטי בניגודיות גבוהה; משקל אחד",
+   "best_for": "יוקרה שקטה, שם פרויקט, כותרת גדולה בלבד"
+  },
+  {
+   "id": "amatic-sc",
+   "family": "Amatic SC",
+   "gf_dir": "ofl/amaticsc",
+   "licence": "OFL-1.1",
+   "class": "handwriting-condensed",
+   "roles": [
+    "accent"
+   ],
+   "voice": "כתב יד צר וקליל",
+   "best_for": "הדגשה בודדת; לא למידע"
+  },
+  {
+   "id": "bona-nova",
+   "family": "Bona Nova",
+   "gf_dir": "ofl/bonanova",
+   "licence": "OFL-1.1",
+   "class": "serif",
+   "roles": [
+    "body",
+    "heading"
+   ],
+   "voice": "סריפי הומניסטי קלאסי",
+   "best_for": "טקסט ארוך בחוברת"
+  },
+  {
+   "id": "playpen-sans-hebrew",
+   "family": "Playpen Sans Hebrew",
+   "gf_dir": "ofl/playpensanshebrew",
+   "licence": "OFL-1.1",
+   "class": "handwriting",
+   "roles": [
+    "accent"
+   ],
+   "voice": "כתב יד קריא וידידותי",
+   "best_for": "הערת שוליים אישית, חתימה"
+  },
+  {
+   "id": "solitreo",
+   "family": "Solitreo",
+   "gf_dir": "ofl/solitreo",
+   "licence": "OFL-1.1",
+   "class": "script",
+   "roles": [
+    "accent"
+   ],
+   "voice": "כתב רהוט היסטורי",
+   "best_for": "אלמנט דקורטיבי בלבד"
+  },
+  {
+   "id": "noto-rashi-hebrew",
+   "family": "Noto Rashi Hebrew",
+   "gf_dir": "ofl/notorashihebrew",
+   "licence": "OFL-1.1",
+   "class": "script-rashi",
+   "roles": [
+    "accent"
+   ],
+   "voice": "כתב רש\"י",
+   "best_for": "הקשר מסורתי בלבד"
+  },
+  {
+   "id": "m-plus-rounded-1c",
+   "family": "M PLUS Rounded 1c",
+   "gf_dir": "ofl/mplusrounded1c",
+   "licence": "OFL-1.1",
+   "class": "sans-rounded",
+   "roles": [
+    "ui",
+    "heading"
+   ],
+   "voice": "מעוגל עם טווח משקלים רחב",
+   "best_for": "חלופה מעוגלת עם משקלים"
+  },
+  {
+   "id": "m-plus-1p",
+   "family": "M PLUS 1p",
+   "gf_dir": "ofl/mplus1p",
+   "licence": "OFL-1.1",
+   "class": "sans-geometric",
+   "roles": [
+    "ui",
+    "label"
+   ],
+   "voice": "גיאומטרי קל",
+   "best_for": "תוויות וממשק"
+  },
+  {
+   "id": "handjet",
+   "family": "Handjet",
+   "gf_dir": "ofl/handjet",
+   "licence": "OFL-1.1",
+   "class": "display-pixel",
+   "roles": [
+    "accent"
+   ],
+   "voice": "פיקסלי, דיגיטלי",
+   "best_for": "אפקט נקודתי בלבד"
+  },
+  {
+   "id": "gveret-levin",
+   "family": "Gveret Levin",
+   "gf_dir": "ofl/gveretlevin",
+   "licence": "OFL-1.1",
+   "class": "handwriting",
+   "roles": [
+    "accent"
+   ],
+   "voice": "כתב יד של מורה",
+   "best_for": "הדגשה אישית"
+  },
+  {
+   "id": "lunasima",
+   "family": "Lunasima",
+   "gf_dir": "ofl/lunasima",
+   "licence": "OFL-1.1",
+   "class": "sans-humanist",
+   "roles": [
+    "body",
+    "ui"
+   ],
+   "voice": "הומניסטי רחב וברור",
+   "best_for": "טקסט נגיש בגודל קטן"
+  },
+  {
+   "id": "arimo",
+   "family": "Arimo",
+   "gf_dir": "ofl/arimo",
+   "licence": "OFL-1.1",
+   "class": "sans-grotesque",
+   "roles": [
+    "body",
+    "ui"
+   ],
+   "voice": "תואם מידות ל Arial",
+   "best_for": "מסמכי אופיס, החלפה חוקית ל Arial"
+  },
+  {
+   "id": "tinos",
+   "family": "Tinos",
+   "gf_dir": "ofl/tinos",
+   "licence": "OFL-1.1",
+   "class": "serif",
+   "roles": [
+    "body"
+   ],
+   "voice": "תואם מידות ל Times New Roman",
+   "best_for": "מסמכים, החלפה חוקית ל Times"
+  },
+  {
+   "id": "cousine",
+   "family": "Cousine",
+   "gf_dir": "ofl/cousine",
+   "licence": "OFL-1.1",
+   "class": "mono",
+   "roles": [
+    "label"
+   ],
+   "voice": "רוחב קבוע",
+   "best_for": "קוד, נתונים מיושרים"
+  },
+  {
+   "id": "google-sans",
+   "family": "Google Sans",
+   "gf_dir": "ofl/googlesans",
+   "licence": "OFL-1.1",
+   "class": "sans geometric",
+   "roles": [
+    "display",
+    "body",
+    "label",
+    "numeric"
+   ],
+   "voice": "גיאומטרי, נקי ועכשווי, עם אופי טכנולוגי ידידותי",
+   "best_for": "דף נחיתה מודרני; מודעות דיגיטל; ממשק",
+   "aliases": [
+    "GoogleSans",
+    "Google Sans Text",
+    "Product Sans"
+   ]
+  },
+  {
+   "id": "libertinus-serif",
+   "family": "Libertinus Serif",
+   "gf_dir": "ofl/libertinusserif",
+   "licence": "OFL-1.1",
+   "class": "serif book",
+   "roles": [
+    "body",
+    "display"
+   ],
+   "voice": "סריף ספרותי קלאסי, מכובד ושקט. אין בו סימן ₪, לכן לא למחירים",
+   "best_for": "חוברת יוקרה; טקסט רץ בדפוס; מסמך מכירה רשמי",
+   "aliases": [
+    "LibertinusSerif",
+    "Linux Libertine"
+   ]
+  },
+  {
+   "id": "cardo",
+   "family": "Cardo",
+   "gf_dir": "ofl/cardo",
+   "licence": "OFL-1.1",
+   "class": "serif classical",
+   "roles": [
+    "display",
+    "body"
+   ],
+   "voice": "סריף קלאסי בעל אופי היסטורי ואצילי",
+   "best_for": "כותרות בחוברת יוקרה; ציטוט; מיתוג מורשת",
+   "aliases": []
+  }
+ ],
+ "commercial": [
+  {
+   "family": "Ploni",
+   "aliases": [
+    "Ploni DL",
+    "Ploni Yad",
+    "PloniDL",
+    "Ploni ML"
+   ],
+   "foundry": "AlefAlefAlef",
+   "url": "https://alefalefalef.co.il",
+   "substitutes": [
+    "heebo",
+    "assistant"
+   ],
+   "substitute_basis": "editorial, low-medium: no free geometric Hebrew sans is a true match",
+   "note": "Separate Desktop, Web and App licences. Desktop licence caps formats per month and fonts per project; ask about the Reseller/Subscription licence for a marketing office."
+  },
+  {
+   "family": "Almoni",
+   "aliases": [
+    "Almoni DL",
+    "Almoni Neue",
+    "Almoni Tzar",
+    "AlmoniDL"
+   ],
+   "foundry": "AlefAlefAlef",
+   "url": "https://alefalefalef.co.il",
+   "substitutes": [
+    "heebo",
+    "assistant"
+   ],
+   "substitute_basis": "editorial, low: style not verified in research",
+   "note": "Same licence structure as Ploni."
+  },
+  {
+   "family": "Greta Sans Hebrew",
+   "aliases": [
+    "Greta Sans",
+    "Greta Text Hebrew",
+    "Greta Text",
+    "GretaSansH+L"
+   ],
+   "foundry": "Typotheque",
+   "url": "https://typotheque.com",
+   "substitutes": [
+    "noto-sans-hebrew"
+   ],
+   "substitute_basis": "editorial, low: functional analogy (many widths and weights), not a visual match",
+   "note": "Desktop licence is perpetual per user; hosted web fonts free up to 25,000 monthly page views, self-hosting is a one-time fee."
+  },
+  {
+   "family": "Fedra Sans Hebrew",
+   "aliases": [
+    "Fedra Sans",
+    "Fedra Serif Hebrew",
+    "Fedra"
+   ],
+   "foundry": "Typotheque (also listed at Hagilda)",
+   "url": "https://typotheque.com",
+   "substitutes": [
+    "assistant",
+    "open-sans"
+   ],
+   "substitute_basis": "editorial, low",
+   "note": null
+  },
+  {
+   "family": "Narkiss",
+   "aliases": [
+    "Narkiss Tam",
+    "Narkis Tam",
+    "Narkiss Block",
+    "Narkis Block",
+    "Narkissim",
+    "Narkiss Yair",
+    "Narkiss Text",
+    "Narkiss Classic"
+   ],
+   "foundry": "Fontef (exclusive distributor of Zvi Narkiss's typefaces since 2019)",
+   "url": "https://fontef.com",
+   "substitutes": [
+    "heebo"
+   ],
+   "substitute_basis": "editorial, low-medium for Narkiss Tam only; Narkiss Block has no credible free equivalent",
+   "note": "Fontef licences: Studio, Company, Website (by monthly visitors), App. Trial files are not for published work."
+  },
+  {
+   "family": "Frank Ruhl (commercial cuts)",
+   "aliases": [
+    "Frank Ruehl Variable",
+    "Frank Ruhl Universal",
+    "Guttman Frank",
+    "FrankRuehl CLM"
+   ],
+   "foundry": "Fontef / Hagilda / Guttman",
+   "url": "https://fontef.com",
+   "substitutes": [
+    "frank-ruhl-libre"
+   ],
+   "substitute_basis": "documented: Frank Ruhl Libre is the open revival of Frank Ruhl (not identical to commercial redesigns)",
+   "note": null
+  },
+  {
+   "family": "Simpler",
+   "aliases": [
+    "Simpler Pro"
+   ],
+   "foundry": "Hagilda",
+   "url": "https://hagilda.com",
+   "substitutes": [],
+   "substitute_basis": "not mapped: style not verified; use match-crop on the reference",
+   "note": "Hagilda: print licence does not cover web; PDF embedding only in read-only documents; buying for an agency or a client needs an external-use licence."
+  },
+  {
+   "family": "Leon",
+   "aliases": [
+    "Cooperative"
+   ],
+   "foundry": "Hafontia",
+   "url": "https://hafontia.com",
+   "substitutes": [],
+   "substitute_basis": "not mapped",
+   "note": "Licence terms not obtained in research."
+  },
+  {
+   "family": "RAG Sans",
+   "aliases": [
+    "RagSans",
+    "Rag Sans",
+    "RAG Marom",
+    "RagMarom",
+    "Marom"
+   ],
+   "foundry": "RAG Studio",
+   "url": "https://ragdesign.co",
+   "substitutes": [
+    "noto-sans-hebrew"
+   ],
+   "substitute_basis": "measured once, medium confidence: match-spec on a reference site ranked Noto Sans Hebrew 500 first (score about 0.79); RAG Marom (bold condensed display) has no close bank match",
+   "note": "Commercial EULA (seen in the font file's name table on a reference site, 2026-11-25). Terms not read; ask the foundry for web + print."
+  },
+  {
+   "family": "Fb Shlager",
+   "foundry": "FontBit",
+   "url": "https://fontbit.co.il",
+   "aliases": [
+    "FbShlager",
+    "Shlager"
+   ],
+   "substitutes": [
+    "noto-sans-hebrew"
+   ],
+   "note": "Measured 2026-11-25 on kava-residence.co.il/02/ (96% of the text). Closest measured open substitute: Noto Sans Hebrew, width axis about 72, weight about 720 for the black cut; library family lib:tayelet-condensed."
+  },
+  {
+   "family": "Fb Aspaklarya",
+   "foundry": "FontBit",
+   "url": "https://fontbit.co.il",
+   "aliases": [
+    "FbAspaklarya",
+    "Aspaklarya"
+   ],
+   "substitutes": [],
+   "note": "Script display face measured 2026-11-25 on kava-residence.co.il/02/. No close open match in the bank."
+  }
+ ],
+ "system": [
+  {
+   "family": "Arial",
+   "aliases": [
+    "Arial Hebrew",
+    "Helvetica",
+    "Helvetica Neue",
+    "Arial Narrow"
+   ],
+   "substitutes": [
+    "arimo",
+    "heebo"
+   ],
+   "note": "Ships with the operating system. Fine in Word/Excel/PowerPoint on that system; not licensed for web-font embedding or redistribution, and missing on other platforms."
+  },
+  {
+   "family": "David",
+   "aliases": [
+    "David CLM"
+   ],
+   "substitutes": [
+    "david-libre"
+   ],
+   "note": "Ships with the operating system. Fine in Word/Excel/PowerPoint on that system; not licensed for web-font embedding or redistribution, and missing on other platforms. Required in Elad's Word/Excel documents; never in marketing layouts."
+  },
+  {
+   "family": "FrankRuehl",
+   "aliases": [
+    "Frank Ruehl",
+    "Frank Ruhl Hofshi"
+   ],
+   "substitutes": [
+    "frank-ruhl-libre"
+   ],
+   "note": "Ships with the operating system. Fine in Word/Excel/PowerPoint on that system; not licensed for web-font embedding or redistribution, and missing on other platforms."
+  },
+  {
+   "family": "Miriam",
+   "aliases": [
+    "Miriam Fixed",
+    "Miriam CLM"
+   ],
+   "substitutes": [
+    "miriam-libre"
+   ],
+   "note": "Ships with the operating system. Fine in Word/Excel/PowerPoint on that system; not licensed for web-font embedding or redistribution, and missing on other platforms."
+  },
+  {
+   "family": "Times New Roman",
+   "aliases": [
+    "Times"
+   ],
+   "substitutes": [
+    "tinos",
+    "frank-ruhl-libre"
+   ],
+   "note": "Ships with the operating system. Fine in Word/Excel/PowerPoint on that system; not licensed for web-font embedding or redistribution, and missing on other platforms."
+  },
+  {
+   "family": "Tahoma",
+   "aliases": [
+    "Segoe UI",
+    "Calibri",
+    "Gisha",
+    "Verdana"
+   ],
+   "substitutes": [
+    "assistant",
+    "open-sans",
+    "heebo"
+   ],
+   "note": "Ships with the operating system. Fine in Word/Excel/PowerPoint on that system; not licensed for web-font embedding or redistribution, and missing on other platforms."
+  },
+  {
+   "family": "Narkisim",
+   "aliases": [
+    "Rod",
+    "Aharoni",
+    "Levenim MT"
+   ],
+   "substitutes": [],
+   "note": "Ships with the operating system. Fine in Word/Excel/PowerPoint on that system; not licensed for web-font embedding or redistribution, and missing on other platforms. Use match-crop to find the closest bank font."
+  }
+ ],
+ "vendor_patterns": [
+  {
+   "pattern": "^fb[a-zא-ת]",
+   "foundry": "FontBit",
+   "url": "https://www.fontbit.co.il",
+   "basis": "naming convention: FontBit families are prefixed Fb (seen live on a reference site: Fb Shlager, Fb Aspaklarya)",
+   "note": "Commercial. Licence terms were not obtained in research; ask FontBit for a web + print quote before using."
+  },
+  {
+   "pattern": "mf$",
+   "foundry": "Masterfont",
+   "url": "https://www.masterfont.co.il",
+   "basis": "naming convention: Masterfont families end with MF (Oron MF, Rimon MF)",
+   "note": "Commercial. Sold as separate Desktop and Webfont licences."
+  },
+  {
+   "pattern": "(aaa|dlaaa)$",
+   "foundry": "AlefAlefAlef",
+   "url": "https://alefalefalef.co.il",
+   "basis": "heuristic, unverified: web files from this foundry often carry an AAA suffix",
+   "note": "Commercial unless it is one of their free-licence fonts."
+  },
+  {
+   "pattern": "^rag(sans|marom|[a-z]{3,})",
+   "foundry": "RAG Studio",
+   "url": "https://ragdesign.co",
+   "basis": "naming seen in the foundry's own font files",
+   "note": "Commercial EULA."
+  }
+ ],
+ "latin_only_open": [
+  "Roboto",
+  "Inter",
+  "Montserrat",
+  "Poppins",
+  "Lato",
+  "Source Sans 3",
+  "Source Sans Pro",
+  "Playfair Display",
+  "Cormorant Garamond",
+  "Cormorant",
+  "DM Sans",
+  "Outfit",
+  "Raleway",
+  "Nunito",
+  "Work Sans",
+  "Manrope",
+  "Merriweather",
+  "Libre Baskerville",
+  "EB Garamond",
+  "Oswald",
+  "Bebas Neue",
+  "Geist",
+  "Space Grotesk"
+ ]
+}

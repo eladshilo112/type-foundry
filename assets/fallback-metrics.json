@@ -1,0 +1,42 @@
+{
+ "Arial": {
+  "upm": 2048,
+  "he_height": 0.5239,
+  "x_height": 0.5186,
+  "cap_height": 0.7158,
+  "digit_height": 0.7188,
+  "he_avg_advance": 0.4787,
+  "latin_avg_advance": 0.4895,
+  "space_advance": 0.2778,
+  "ascent": 0.9053,
+  "descent": 0.2119,
+  "line_gap": 0.0327,
+  "v_stem": 0.0967,
+  "h_bar": 0.0817,
+  "stem_ratio": 0.1845,
+  "width_ratio": 0.9138,
+  "latin_x_to_hebrew": 0.9897,
+  "latin_cap_to_hebrew": 1.3663,
+  "contrast": 0.8448
+ },
+ "Times New Roman": {
+  "upm": 2048,
+  "he_height": 0.5498,
+  "x_height": 0.4473,
+  "cap_height": 0.6621,
+  "digit_height": 0.6758,
+  "he_avg_advance": 0.4193,
+  "latin_avg_advance": 0.4593,
+  "space_advance": 0.25,
+  "ascent": 0.8911,
+  "descent": 0.2163,
+  "line_gap": 0.0425,
+  "v_stem": 0.0433,
+  "h_bar": 0.1067,
+  "stem_ratio": 0.0788,
+  "width_ratio": 0.7627,
+  "latin_x_to_hebrew": 0.8135,
+  "latin_cap_to_hebrew": 1.2043,
+  "contrast": 2.4615
+ }
+}

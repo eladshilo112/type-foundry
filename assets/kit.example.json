@@ -1,0 +1,14 @@
+{
+  "name": "Project Name",
+  "reference": "URL or file that was measured, and what it uses",
+  "rationale": "למה הגופנים האלה: מה נמדד ברפרנס, מה נבחר ומה נדחה.",
+  "roles": {
+    "display": {"family": "frank-ruhl-libre", "weights": [400, 700], "line_height": 1.12, "tracking_em": 0},
+    "body": {"family": "assistant", "weights": [400, 600], "line_height": 1.55},
+    "numeric": {"family": "frank-ruhl-libre", "weights": [500, 700], "features": ["tnum", "lnum"]},
+    "label": {"family": "assistant", "weights": [500], "line_height": 1.25, "tracking_em": 0.01}
+  },
+  "scale": {"base_px": 18, "ratio": 1.25, "mobile_base_px": 16, "mobile_ratio": 1.2},
+  "print_pt": {"כותרת שער": 34, "כותרת עמוד": 20, "גוף טקסט": 10.5, "טבלת מחירים": 9.5, "תווית בתכנית": 7.5, "אותיות קטנות": 6.5},
+  "sample": {"project": "שם הפרויקט", "headline": "כותרת אמיתית מהקמפיין"}
+}
