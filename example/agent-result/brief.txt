@@ -1,0 +1,9 @@
+Read SKILL.md (Anthropic frontend-design) and baseline.html in this directory. Apply the skill to this brief. Use the Write tool to save the working, complete, single-file HTML. Do not access any other folders. Preserve the Hebrew registration fields, sample price and local success behavior. Use offline CSS and scripts. No CDN, web requests or backend.
+
+Read baseline.html and the attached frontend-design instructions.
+Design a Hebrew right-to-left registration page for a first-time workshop attendee.
+Give the title, example price and registration button a clear reading order.
+Keep the Hebrew copy, both labelled fields and the local demo submission working.
+Save the result as my-workshop.html beside baseline.html.
+
+When done, respond exactly: Saved my-workshop.html.

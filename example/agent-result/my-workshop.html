@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>סדנת בניית אתרים | הדגמה מקומית</title>
+<style>
+:root{--ink:#0f1b3d;--paper:#e6edf6;--cobalt:#2437e8;--sun:#ffcf33;--line:#9fb0c9;--soft:#fff;--err:#a3220f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 "Segoe UI","Heebo","Rubik",Arial,sans-serif}
+main{max-width:1060px;margin:auto;padding:36px 40px 56px}
+header{display:flex;align-items:center;justify-content:space-between;padding-block-end:16px;border-block-end:2px solid var(--ink);font-weight:700;font-size:16px}
+header small{font-weight:400;font-size:15px}
+.layout{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(28px,6vw,80px);align-items:start;margin-block-start:48px}
+.kicker{font-weight:700;color:var(--cobalt);font-size:16px;margin:0 0 6px}
+h1{font-size:clamp(42px,5.6vw,80px);line-height:1.05;font-weight:800;margin:0 0 20px;letter-spacing:-.01em}
+.agenda{margin:0 0 28px;max-width:34ch;font-size:19px}
+.facts{display:flex;align-items:stretch;gap:0;margin:0;filter:drop-shadow(0 2px 0 var(--ink))}
+.facts>div{padding:14px 20px}
+.duration{background:var(--soft);border:2px solid var(--ink);border-inline-start:0;border-radius:0 10px 10px 0;display:flex;flex-direction:column;justify-content:center}
+.ticket{background:var(--sun);border:2px solid var(--ink);border-radius:10px 0 0 10px;position:relative;order:-1;border-inline-end:2px dashed var(--ink)}
+.facts dt{font-size:14px;margin:0}
+.facts dd{margin:0;font-weight:800}
+.duration dd{font-size:22px}
+#price{font-size:clamp(46px,6vw,68px);line-height:1;display:inline-block;font-weight:800}
+.card{background:var(--soft);padding:30px;border:2px solid var(--ink);border-radius:14px;box-shadow:8px 8px 0 var(--cobalt)}
+h2{font-size:24px;line-height:1.25;margin:0 0 20px}
+label{display:block;font-weight:700;font-size:16px}
+input,button{display:block;width:100%;font:inherit;border-radius:8px}
+input{margin:5px 0 16px;padding:11px 13px;border:2px solid var(--ink);background:#f7f9fd;color:var(--ink);text-align:start}
+input:focus-visible,button:focus-visible{outline:4px solid var(--sun);outline-offset:2px;box-shadow:0 0 0 2px var(--ink)}
+input:user-invalid{border-color:var(--err)}
+button{background:var(--cobalt);color:#fff;font-weight:800;font-size:20px;padding:15px 10px;border:2px solid var(--ink);cursor:pointer;transition:transform .12s,box-shadow .12s;box-shadow:0 4px 0 var(--ink)}
+button:hover{transform:translateY(-1px)}
+button:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+#success{color:#0a5a32;font-weight:700;margin:16px 0 0;padding:10px 14px;background:#dff5e8;border-radius:8px;border-inline-start:6px solid #0a5a32}
+#success:empty{display:none}
+#success.show{animation:pop .35s ease-out}
+@keyframes pop{from{transform:scale(.96);opacity:0}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){#success.show{animation:none}button{transition:none}}
+@media(max-width:760px){main{padding:18px 18px 40px}.layout{grid-template-columns:1fr;margin-block-start:28px;gap:28px}.card{padding:22px;box-shadow:5px 5px 0 var(--cobalt)}h1{font-size:44px}.agenda{font-size:17px;margin-bottom:20px}}
+</style>
+</head>
+<body><main><header><b dir="ltr">AINATION</b><small>דף הדגמה</small></header><div class="layout"><section>
+<p class="kicker">סדנה מעשית בעברית</p><h1>בונים אתר<br>עם בינה מלאכותית</h1>
+<p class="agenda">מרעיון למסך הרשמה שעובד גם בטלפון. מתרגלים יחד כתיבה, עיצוב ובדיקה.</p>
+<dl class="facts"><div class="ticket"><dt>מחיר לדוגמה</dt><dd><bdi id="price" dir="ltr"><span id="digits">120</span>&nbsp;<span id="shekel">₪</span></bdi></dd></div><div class="duration"><dt>משך הסדנה</dt><dd>שעה וחצי</dd></div></dl>
+</section><form class="card" id="signup"><h2>הרשמה לסדנה</h2>
+<label for="name">שם מלא</label><input autocomplete="name" id="name" name="name" required>
+<label for="email">דואר אלקטרוני</label><input id="email" name="email" type="email" dir="ltr" autocomplete="email" required>
+<button id="submit">הרשמה לסדנה</button><p id="success" role="status"></p>
+</form></div></main><script>
+document.getElementById('signup').addEventListener('submit',event=>{
+ event.preventDefault();
+ var s=document.getElementById('success');
+ s.textContent='ההרשמה לדוגמה הושלמה.';
+ s.classList.remove('show');void s.offsetWidth;s.classList.add('show');
+});
+</script></body></html>
